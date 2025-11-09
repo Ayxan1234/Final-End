@@ -1,0 +1,265 @@
+.blogs {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+
+
+    .blogcontent {
+        width: 50%;
+        margin-top: 30px;
+
+        img {
+            width: 90%;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .admin-model {
+            display: flex;
+            gap: 10px;
+
+            .admin {
+                display: flex;
+                gap: 5px;
+
+                span {
+                    color: #FB9DAB;
+                }
+            }
+
+            .model {
+                display: flex;
+                gap: 5px;
+
+                span {
+                    color: #FB9DAB;
+                }
+            }
+        }
+    }
+
+    .magical {
+        font-size: 25px;
+        font-weight: 700;
+        text-align: start;
+    }
+}
+
+
+.twoblogs {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+
+    .blogcontent {
+        width: 90%;
+        margin-top: 30px;
+
+        img {
+            width: 48%;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+
+        .admin-model {
+            display: flex;
+            gap: 10px;
+
+            .admin {
+                display: flex;
+                gap: 5px;
+
+                span {
+                    color: #FB9DAB;
+                }
+            }
+
+            .model {
+                display: flex;
+                gap: 5px;
+
+                span {
+                    color: #FB9DAB;
+                }
+            }
+        }
+    }
+
+    .magical {
+        font-size: 25px;
+        font-weight: 700;
+    }
+}
+
+
+.threeblogs {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+
+
+    .blogcontent {
+        width: 90%;
+
+        img {
+            width: 100%;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .admin-model {
+            display: flex;
+            gap: 10px;
+
+            .admin {
+                display: flex;
+                gap: 5px;
+
+                span {
+                    color: #FB9DAB;
+                }
+            }
+
+            .model {
+                display: flex;
+                gap: 5px;
+
+                span {
+                    color: #FB9DAB;
+                }
+            }
+        }
+    }
+
+    .magical {
+        font-size: 25px;
+        font-weight: 700;
+    }
+}
+
+.blogs:nth-child(1) {
+    position: relative;
+    top: -20px;
+    /* birinci aşağıda */
+}
+
+.blogs:nth-child(2) {
+    position: relative;
+    /* top: -20px; ikinci yuxarıda */
+}
+
+/* Pagination hissəsi */
+.blog-pagination {
+    margin-top: 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.blog-pagination .page-btn {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 16px;
+    color: #333;
+    background-color: #f3f3f3;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.blog-pagination .page-btn:hover {
+    background-color: #000;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+.blog-pagination .active {
+    background-color: #000;
+    color: #fff;
+    transform: scale(1.1);
+    margin-bottom: 30px;
+}
+
+/* 🟣 Blogs responsive 860px → 300px */
+@media (max-width: 860px) {
+
+    .blogs,
+    .twoblogs,
+    .threeblogs {
+        width: 100%;
+        margin: 0 auto;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .blogs .blogcontent,
+    .twoblogs .blogcontent,
+    .threeblogs .blogcontent {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .blogs .blogcontent img,
+    .twoblogs .blogcontent img,
+    .threeblogs .blogcontent img {
+        width: 100%;
+        /* tam genişlik */
+        height: auto;
+        object-fit: cover;
+        border-radius: 5px;
+    }
+
+    .blogs .admin-model,
+    .twoblogs .admin-model,
+    .threeblogs .admin-model {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .blogs .admin-model .admin span,
+    .twoblogs .admin-model .admin span,
+    .threeblogs .admin-model .admin span,
+    .blogs .admin-model .model span,
+    .twoblogs .admin-model .model span,
+    .threeblogs .admin-model .model span {
+        font-size: 0.85rem;
+    }
+
+    .magical {
+        font-size: 20px;
+    }
+
+    /* Blogs position adjustment */
+    .blogs:nth-child(1),
+    .blogs:nth-child(2) {
+        position: static;
+        top: 0;
+    }
+
+    /* Pagination adaptiv */
+    .blog-pagination {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .blog-pagination .page-btn {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    .blog-pagination .active {
+        transform: scale(1.05);
+        margin-bottom: 20px;
+    }
+}

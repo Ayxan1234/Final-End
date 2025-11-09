@@ -1,0 +1,76 @@
+.shoppingcard {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    margin-bottom: 30px;
+
+    .cardname {
+        width: 28%;
+        display: flex;
+        gap: 10px;
+
+        svg {
+            font-size: 4rem;
+            color: gray;
+        }
+
+        p {
+            margin: 0;
+        }
+
+    }
+
+    .cardname h2:hover,
+    .cardname h3:hover,
+    .cardname h4:hover {
+        color: gray;
+        background: none;
+    }
+
+    .limited span {
+        margin-left: 15px;
+    }
+}
+
+hr {
+    width: 80%;
+    margin: 30px auto;
+    height: 5px;
+}
+/* 🟦 860px-dən 300px-ə qədər shoppingcard responsive */
+@media (max-width: 860px) and (min-width: 300px) {
+    .shoppingcard {
+        width: 100%;
+        flex-direction: column; /* yan-yana -> alt-alta */
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .shoppingcard .cardname {
+        width: 100%;
+        flex-direction: row; /* svg və text yan-yana */
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .shoppingcard .cardname svg {
+        font-size: 3rem; /* ekran daraldıqca kiçilir */
+    }
+
+    .shoppingcard .cardname p {
+        text-align: center;
+        font-size: 14px; /* adaptiv font */
+    }
+
+    .limited span {
+        margin-left: 10px; /* kiçik ekran üçün boşluq azaldıldı */
+    }
+
+    hr {
+        width: 95%; /* tam genişlik üçün */
+        margin: 20px auto;
+        height: 4px;
+    }
+}

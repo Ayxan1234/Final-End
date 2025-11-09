@@ -1,0 +1,197 @@
+.mainsection {
+  margin-top: 30px;
+
+  .coresection {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+    cursor: pointer;
+
+    .facemakeup {
+      width: 60%;
+      height: 400px;
+      background-image: url("https://ld-wp73.template-help.com/woocommerce/prod_16812/v4/wp-content/uploads/2020/02/banner01.png");
+      background-size: cover;
+      padding-left: 30px;
+      padding-top: 30px;
+
+      h1 {
+        font-weight: bold;
+        margin: 0;
+        display: flex;
+        align-items: start;
+      }
+
+      h2 {
+        font-weight: 100;
+        font-size: 2.5rem;
+      }
+    }
+
+    .eyemakeup {
+      width: 60%;
+      height: 400px;
+      background-image: url("https://ld-wp73.template-help.com/woocommerce/prod_16812/v4/wp-content/uploads/2020/02/banner02.png");
+      background-size: cover;
+      padding-left: 30px;
+      padding-top: 30px;
+
+      h1 {
+        font-weight: bold;
+        margin: 0;
+        display: flex;
+        align-items: start;
+      }
+
+      h2 {
+        font-weight: 100;
+        font-size: 2.5rem;
+      }
+    }
+  }
+
+  .coresectiontwo {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    cursor: pointer;
+
+    .lipmakeup {
+      width: 60%;
+      height: 400px;
+      background-image: url("https://ld-wp73.template-help.com/woocommerce/prod_16812/v4/wp-content/uploads/2020/02/banner03.png");
+      background-size: cover;
+      padding-left: 30px;
+      padding-top: 30px;
+
+      h1 {
+        font-weight: bold;
+        margin: 0;
+        display: flex;
+        align-items: start;
+      }
+
+      h2 {
+        font-weight: 100;
+        font-size: 2.5rem;
+      }
+    }
+
+    .kitsmakeup {
+      width: 60%;
+      height: 400px;
+      background-image: url("https://ld-wp73.template-help.com/woocommerce/prod_16812/v4/wp-content/uploads/2020/02/banner04.png");
+      background-size: cover;
+      padding-left: 30px;
+      padding-top: 30px;
+
+      h1 {
+        font-weight: bold;
+        margin: 0;
+        display: flex;
+        align-items: start;
+      }
+
+      h2 {
+        font-weight: 100;
+        font-size: 2.5rem;
+      }
+    }
+  }
+
+  .coresectiontwo>div {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+  }
+
+  .line {
+    width: 0;
+    height: 3px;
+    background-color: #fff;
+    opacity: 0;
+    transition: width 0.4s ease, opacity 0.4s ease;
+    margin-top: 5px;
+  }
+
+  .coresectiontwo>div:hover .line {
+    width: 95%;
+    opacity: 1;
+  }
+
+
+
+  .coresection>div {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+  }
+
+  .line {
+    width: 0;
+    height: 3px;
+    background-color: #fff;
+    opacity: 0;
+    transition: width 0.6s ease, opacity 0.6s ease;
+    margin-top: 5px;
+  }
+
+  .coresection>div:hover .line {
+    width: 95%;
+    opacity: 1;
+  }
+
+}
+
+/* 🟦 860px-dən 300px-ə qədər mainsection tam ekran */
+@media (max-width: 860px) and (min-width: 300px) {
+  .mainsection {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .mainsection .coresection,
+  .mainsection .coresectiontwo {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* yan-yana -> alt-alta */
+    align-items: center;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .mainsection .facemakeup,
+  .mainsection .eyemakeup,
+  .mainsection .lipmakeup,
+  .mainsection .kitsmakeup {
+    width: 100%;
+    /* tam genişlik */
+    height: auto;
+    /* adaptiv hündürlük */
+    padding: 15px;
+    /* iç boşluq */
+    background-size: cover;
+    background-position: center;
+  }
+
+  .mainsection h1 {
+    font-size: 18px;
+    text-align: center;
+    margin: 0;
+  }
+
+  .mainsection h2 {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .mainsection .line {
+    width: 40px;
+  }
+}

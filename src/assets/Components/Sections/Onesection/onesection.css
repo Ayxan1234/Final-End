@@ -1,0 +1,145 @@
+.carouselitem {
+  h1 {
+    font-size: 4.8rem;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    width: 33.5%;
+    position: absolute;
+    top: 12rem;
+    left: 54rem;
+  }
+
+  span {
+    background-color: black;
+  }
+
+
+  button {
+    width: 12rem;
+    height: 47px;
+    font-size: 15px;
+    color: #fff;
+    background-color: #000;
+    cursor: pointer;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    transition: .5s;
+    border: none;
+    outline: none;
+    position: absolute;
+    top: 38rem;
+    left: 65rem;
+
+    &:hover {
+      background-color: #FB9DAB;
+    }
+  }
+}
+
+.carouselitem1 {
+
+  h1 {
+    font-size: 4.8rem;
+    color: #000;
+    text-align: center;
+    font-weight: bold;
+    width: 33.5%;
+    position: absolute;
+    top: 10rem;
+    left: 57rem;
+  }
+
+  button {
+    width: 12rem;
+    height: 47px;
+    font-size: 15px;
+    color: #fff;
+    background-color: #000;
+    cursor: pointer;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    transition: .5s;
+    border: none;
+    outline: none;
+    position: absolute;
+    top: 40rem;
+    left: 67rem;
+
+    &:hover {
+      background-color: #FB9DAB;
+    }
+  }
+}
+
+.carouselitem2 {
+
+  h1 {
+    font-size: 4.8rem;
+    color: #000;
+    text-align: center;
+    font-weight: bold;
+    width: 35%;
+    position: absolute;
+    top: 13rem;
+    left: 57rem;
+  }
+
+  button {
+    width: 12rem;
+    height: 47px;
+    font-size: 15px;
+    color: #fff;
+    background-color: #000;
+    cursor: pointer;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    transition: .5s;
+    border: none;
+    outline: none;
+    position: absolute;
+    top: 38rem;
+    left: 68rem;
+
+    &:hover {
+      background-color: #FB9DAB;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 60vh;
+    object-fit: cover;
+  }
+
+  .carouselitem h1,
+  .carouselitem1 h1,
+  .carouselitem2 h1 {
+    font-size: 1.2rem;
+    padding: 0 10px;
+  }
+
+  .carouselitem button,
+  .carouselitem1 button,
+  .carouselitem2 button {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 400px) {
+
+  .carouselitem h1,
+  .carouselitem1 h1,
+  .carouselitem2 h1 {
+    font-size: 1rem;
+  }
+
+  .carouselitem button,
+  .carouselitem1 button,
+  .carouselitem2 button {
+    padding: 6px 15px;
+    font-size: 0.8rem;
+  }
+}

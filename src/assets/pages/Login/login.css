@@ -1,0 +1,131 @@
+.lux-login-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f8f8, #eaeaea);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.lux-login-card {
+  background: white;
+  border-radius: 16px;
+  padding: 45px 40px;
+  width: 380px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f1f1f1;
+  transition: all 0.3s ease;
+}
+
+.lux-login-card:hover {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.lux-title {
+  font-size: 1.9rem;
+  text-align: center;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.lux-subtitle {
+  text-align: center;
+  color: #777;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.lux-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.lux-input:hover,
+.lux-input:focus-within {
+  border-color: #c9a47e;
+  box-shadow: 0 0 0 3px rgba(201, 164, 126, 0.1);
+}
+
+.lux-input .icon {
+  color: #c9a47e;
+  font-size: 1.1rem;
+  margin-right: 10px;
+}
+
+.lux-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.eye {
+  position: absolute;
+  right: 14px;
+  font-size: 1.2rem;
+  color: #bca88b;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.eye:hover {
+  color: #a38661;
+}
+
+.lux-error {
+  color: #d85c5c;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+button {
+  width: 100%;
+  border: none;
+  background: linear-gradient(90deg, #c9a47e, #e7cba1);
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #b99267, #e0b97d);
+  box-shadow: 0 5px 15px rgba(201, 164, 126, 0.3);
+}
+
+.lux-footer {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.lux-footer a {
+  color: #c9a47e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lux-footer a:hover {
+  text-decoration: underline;
+}
+.error-text {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 4px;
+  text-align: left;
+}

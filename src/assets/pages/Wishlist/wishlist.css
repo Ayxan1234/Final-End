@@ -1,0 +1,53 @@
+.cardss{
+    display: flex;
+    width: 80%;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px auto;
+    gap: 20px;
+}
+.card-img-top{
+    width: 100%;
+    height: 300px;
+}
+.close {
+    opacity: 0;
+    transition: .5s;
+    svg {
+        position: absolute;
+        top: 10px;
+        left: 18rem;
+        font-size: 23px;
+    }
+}
+.card:hover{
+    .close{
+        opacity: 1;
+    }
+}
+.titlebox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    span{
+        text-decoration: line-through;
+    }
+}
+.price{
+    .span{
+        font-weight: 700;
+        text-decoration: none;
+        margin-left: 8px;
+    }
+}
+.addcard{
+    width: 280px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: 500;
+}

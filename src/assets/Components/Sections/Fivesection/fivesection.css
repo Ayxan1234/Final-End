@@ -1,0 +1,32 @@
+.fivesection{
+    display: flex;
+    margin-top: 30px;
+    .fivesectionbox{
+        width: 50%;
+        height: 500px;
+        background-image: url("https://ld-wp73.template-help.com/woocommerce/prod_16812/v4/wp-content/uploads/2020/02/home-banner05.png");
+        background-size: cover;
+    }
+    .fivesecbox{
+        width: 50%;
+        height: 500px;
+        background-image: url("https://ld-wp73.template-help.com/woocommerce/prod_16812/v4/wp-content/uploads/2020/02/home-banner06.png");
+        background-size: cover;
+    }
+}
+/* 🟦 860px-dən 300px-ə qədər fivesection responsive */
+@media (max-width: 860px) and (min-width: 300px) {
+    .fivesection {
+        flex-direction: column; /* yan-yana -> alt-alta */
+        gap: 15px; /* boxlar arasında boşluq */
+        margin-top: 20px;
+    }
+
+    .fivesection .fivesectionbox,
+    .fivesection .fivesecbox {
+        width: 100%; /* tam genişlik */
+        height: 300px; /* adaptiv hündürlük, lazım olsa daha da kiçildilə bilər */
+        background-size: cover;
+        background-position: center; /* şəkil mərkəzdə qalsın */
+    }
+}
